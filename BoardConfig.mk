@@ -177,7 +177,7 @@ BOARD_USES_METADATA_PARTITION := true
 TARGET_RO_FILE_SYSTEM_TYPE ?= ext4
 BOARD_PRODUCTIMAGE_MINIMAL_PARTITION_RESERVED_SIZE := false
 ifneq ($(TARGET_RO_FILE_SYSTEM_TYPE),erofs)
--include vendor/lineage/config/BoardConfigReservedSize.mk
+-include vendor/matrixx/config/BoardConfigReservedSize.mk
 else
 BOARD_EROFS_COMPRESSOR := lz4
 BOARD_EROFS_PCLUSTER_SIZE := 262144
